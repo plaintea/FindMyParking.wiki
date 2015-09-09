@@ -9,5 +9,5 @@ Update2 - carparkid, area, available<br>
 Update3 - carparkid, slot, availabe<br>
 <br>
 Arduino + sensor (ultra sonic)<br>
-update1 - carparkid, gate, in/out
-update2 - carparkid, slot, available
+update1 - carparkid, gate, in/out<br>
+update2 - carparkid, slot, available<br>
